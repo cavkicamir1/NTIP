@@ -35,6 +35,61 @@ Poslovna pravila koja provodi backend:
 - cijena se u stavci narudžbe pamti onakva kakva je bila u trenutku narudžbe
 - pri otkazivanju narudžbe zaliha se vraća; otkazana narudžba se više ne može mijenjati
 
+## Izgled aplikacije
+
+### Kupac
+
+**Početna stranica i katalog:** hero sekcija, vremenska prognoza za Sarajevo s preporukom za trening
+i katalog proizvoda sa slikama, pretragom i filtrom po kategoriji.
+
+![Početna stranica s prognozom i katalogom](docs/screenshots/02-pocetna-katalog.png)
+
+**Registracija:** ime, email, lozinka i potvrda lozinke. Nov korisnik dobija ulogu `user`.
+
+![Forma za registraciju](docs/screenshots/10-registracija.png)
+
+**Korpa i podaci za dostavu:** stavke s promjenom količine, forma za dostavu s imenom i prezimenom
+popunjenim iz profila i sažetak narudžbe s istaknutim ukupnim iznosom.
+
+![Korpa s formom za dostavu i sažetkom narudžbe](docs/screenshots/04-korpa-dostava.png)
+
+**Detalji narudžbe:** poruka nakon uspješne narudžbe, status, primalac, telefon, adresa dostave,
+stavke i ukupna cijena. Dok je narudžba na čekanju, kupac je može otkazati.
+
+![Detalji kreirane narudžbe](docs/screenshots/05-detalji-narudzbe.png)
+
+### Zaboravljena lozinka
+
+**Zahtjev za promjenu lozinke:** korisnik unosi email, a aplikacija mu šalje link.
+
+![Forma za zaboravljenu lozinku](docs/screenshots/03-zaboravljena-lozinka.png)
+
+**Mail s linkom (Mailpit):** link vodi na stranicu `/reset-password` na frontendu i vrijedi 60 minuta.
+Tekst maila je Laravelov standardni, na engleskom.
+
+![Mail za promjenu lozinke u Mailpitu](docs/screenshots/01-mail-promjena-lozinke.png)
+
+### Administracija (admin i manager)
+
+**Novi proizvod:** naziv, kategorija, brend, cijena, stanje, opis, slika s pregledom
+(JPG, PNG ili WEBP do 2 MB) i oznaka da li je proizvod vidljiv u katalogu.
+
+![Forma za novi proizvod](docs/screenshots/06-admin-novi-proizvod.png)
+
+**Nova kategorija:** forma s nazivom. U pozadini je lista kategorija s brojem proizvoda.
+
+![Forma za novu kategoriju](docs/screenshots/07-admin-nova-kategorija.png)
+
+**Nova vijest:** naslov, sadržaj i datum objave. Bez datuma vijest nije objavljena, a s datumom
+u budućnosti prikazuje se tek tada.
+
+![Forma za novu vijest](docs/screenshots/08-admin-nova-vijest.png)
+
+**Narudžbe:** narudžbe svih kupaca s ukupnim iznosom i statusom. Status se mijenja iz padajuće liste,
+a otkazana narudžba se više ne može mijenjati.
+
+![Admin lista narudžbi s promjenom statusa](docs/screenshots/09-admin-narudzbe.png)
+
 ## Tehnologije
 
 | Dio | Tehnologije |
