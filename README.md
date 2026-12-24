@@ -346,7 +346,3 @@ Seeder pravi i 4 kategorije (Obuća, Odjeća, Fitness, Lopte) i 8 proizvoda s na
 - **Odvojene ovlasti za admina i managera.** Sada imaju iste ovlasti.
 - **Zaštita Swagger dokumentacije.** Dokumentacija je javno dostupna.
 - **Online plaćanje.** Status `paid` mijenja admin ili manager ručno.
-
-**Poznati problem:** migracija `2026_12_13_174145_add_soft_deletes_to_products_table` dodaje kolonu
-`deleted_at`, koju `create_products_table` već pravi. Zato bi `php artisan migrate --seed` na praznoj
-bazi mogao stati s greškom da kolona već postoji. To treba popraviti prije predaje.
