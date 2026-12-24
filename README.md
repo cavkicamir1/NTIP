@@ -39,7 +39,7 @@ Poslovna pravila koja provodi backend:
 
 ### Kupac
 
-**Početna stranica i katalog:** hero sekcija, vremenska prognoza za Sarajevo s preporukom za trening
+**Početna stranica i katalog:** Naslov, vremenska prognoza za Sarajevo s preporukom za trening
 i katalog proizvoda sa slikama, pretragom i filtrom po kategoriji.
 
 ![Početna stranica s prognozom i katalogom](docs/screenshots/02-pocetna-katalog.png)
